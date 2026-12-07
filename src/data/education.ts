@@ -14,7 +14,7 @@ export const EDUCATION: readonly EducationItem[] = [
     degree: { en: "Master's degree in Software Engineering", fr: "Master en Ingénierie Logicielle" },
     school: "Université Numérique Cheikh Hamidou Kane",
     location: { en: "Dakar, Senegal", fr: "Dakar, Sénégal" },
-    period: { en: "Ongoing", fr: "En cours" },
+    period: { en: "2026", fr: "2026" },
     description: {
       en: "Advanced studies in Software Engineering, focusing on modern software development practices and methodologies.",
       fr: "Études avancées en ingénierie logicielle, axées sur les pratiques et méthodologies modernes de développement.",

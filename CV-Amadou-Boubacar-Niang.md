@@ -10,7 +10,7 @@ Portfolio : (lien à insérer)
 
 ## PROFIL
 
-Développeur Full-Stack (Angular / React / Next.js / Node.js / Spring Boot) avec plus de 2 ans d'expérience sur des projets livrés en production, dont **esimapp.io**, ma propre boutique d'eSIM de voyage (200+ destinations, conçue, développée et exploitée seul), **PRNow.io**, plateforme SaaS propulsée par IA connectant les entreprises à **400+ éditeurs dans 190 pays**, et **Logidoo**, module d'optimisation logistique 3D déployé en production. Actuellement en Master d'Ingénierie Logicielle à l'UNCHK, certifié FullStack Engineer EDACY (2025). J'interviens de la conception de l'architecture jusqu'au déploiement, avec une exigence forte sur la qualité du code et l'expérience utilisateur.
+Développeur Full-Stack (Angular / React / Next.js / Node.js / Spring Boot) avec plus de 2 ans d'expérience sur des projets livrés en production, dont **esimapp.io**, ma propre boutique d'eSIM de voyage (200+ destinations, conçue, développée et exploitée seul), **PRNow.io**, plateforme SaaS propulsée par IA connectant les entreprises à **400+ éditeurs dans 190 pays**, et **Logidoo**, module d'optimisation logistique 3D déployé en production. Titulaire d'un Master en Ingénierie Logicielle (UNCHK, 2026), certifié FullStack Engineer EDACY (2025). J'interviens de la conception de l'architecture jusqu'au déploiement, avec une exigence forte sur la qualité du code et l'expérience utilisateur.
 
 ---
 
@@ -103,7 +103,7 @@ Serious game mobile 3D sur la vie de Cheikh Hamidou Kane, avec scénarios intera
 
 ## FORMATION
 
-**Master en Ingénierie Logicielle** — *En cours (obtention prévue 2026)*
+**Master en Ingénierie Logicielle** — *2026*
 Université Numérique Cheikh Hamidou Kane (UNCHK), Dakar
 Spécialisation en architectures logicielles avancées et développement d'applications d'entreprise.
 
