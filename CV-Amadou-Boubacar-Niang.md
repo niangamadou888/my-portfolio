@@ -24,6 +24,14 @@ Développeur Full-Stack (Angular / React / Next.js / Node.js / Spring Boot) avec
 - Comptes optionnels (e-mail, Google, Telegram), portefeuille rechargeable par carte ou crypto, back-office avec rôles admin/support ; **4 500+ tests automatisés**, déploiement scripté avec retour arrière.
 - Live : https://esimapp.io
 
+### Fondateur & Développeur — CVperJob.com
+*Novembre 2026 – Présent · Remote*
+
+- SaaS qui transforme un CV et une offre d'emploi en **CV réécrit pour cette offre**, lettre de motivation et rapport d'adéquation (score sur 100, points couverts et manquants), modifiables en ligne et téléchargeables en PDF et DOCX.
+- IA (API Claude) qui n'invente aucun fait : noms, dates et chiffres vérifiés par rapport au CV d'origine, liste des changements ; **8 modèles**, documents en **7 langues**.
+- Connexion sans mot de passe (lien magique, Google, LinkedIn), trois abonnements mensuels (Whop), Next.js et Supabase auto-hébergé sur mon VPS ; **3 900+ tests automatisés**.
+- Live : https://cvperjob.com
+
 ### Développeur Web Full-Stack — Freelance (Upwork)
 *Mai 2024 – Présent · Remote*
 
@@ -61,6 +69,16 @@ Développeur Full-Stack (Angular / React / Next.js / Node.js / Spring Boot) avec
 **React · TypeScript · Express · Vite · Tailwind CSS · Playwright**
 Live : https://esimapp.io
 eSIM prépayées pour 200+ destinations, prix au Go, le moins cher en premier. Paiement, livraison de l'eSIM (QR code, code d'activation) et remboursements entièrement automatisés ; comptes optionnels, portefeuille carte/crypto, back-office ; 4 500+ tests automatisés.
+
+### CVperJob.com — CV Adapté à Chaque Offre d'Emploi
+**Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL · API Claude**
+Live : https://cvperjob.com
+Mon propre produit : un CV réécrit pour chaque offre, une lettre de motivation et un rapport d'adéquation, en PDF ou DOCX, sans jamais inventer un fait absent du CV d'origine.
+
+### SunuVideo.com — Pubs Vidéo IA pour Vendeurs
+**Python · FastAPI · Next.js · PostgreSQL · FFmpeg · Docker**
+Live : https://sunuvideo.com
+Réalisé pour un client : le vendeur envoie une photo de son produit et reçoit en 10 minutes environ une pub verticale de 15 s avec voix off en français, musique et sous-titres incrustés.
 
 ### Logidoo — Module d'Optimisation de Chargement
 **MongoDB · Express · Angular · Node.js (MEAN)**
