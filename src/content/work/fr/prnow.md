@@ -6,7 +6,7 @@ period: "Août 2025 – aujourd'hui"
 named: true
 liveUrl: "https://prnow.io"
 featured: 2
-order: 2
+order: 4
 stack: ["Next.js 15", "React 19", "TypeScript", "MariaDB", "Tailwind CSS", "DeepSeek & Gemini", "Cloudflare"]
 facts:
   - value: "11"

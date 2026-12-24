@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { readPage } from "./helpers";
 
-const CASES = ["prnow", "smsapp", "podcasttranscript", "multi-server-hosting", "seo-data-api"] as const;
+const CASES = ["cvperjob", "sunuvideo", "prnow", "smsapp", "podcasttranscript", "multi-server-hosting", "seo-data-api"] as const;
 const UNNAMED = ["multi-server-hosting", "seo-data-api"] as const;
 
 describe("work pages", () => {
-  it.each(["/work/", "/fr/work/"])("%s lists all five case studies, then seven more projects", (route) => {
+  it.each(["/work/", "/fr/work/"])("%s lists every case study, then seven more projects", (route) => {
     const page = readPage(route);
     expect(page.querySelectorAll("h1")).toHaveLength(1);
     const prefix = route.startsWith("/fr/") ? "/fr" : "";

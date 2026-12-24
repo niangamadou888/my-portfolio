@@ -6,7 +6,7 @@ period: "Feb 2026 – present"
 named: true
 liveUrl: "https://smsapp.io"
 featured: 3
-order: 3
+order: 5
 stack: ["React", "TypeScript", "Express", "MySQL", "Tailwind CSS", "Flutter", "DeepSeek"]
 facts:
   - value: "24"

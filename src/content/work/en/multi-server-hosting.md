@@ -4,7 +4,7 @@ summary: "Put 13 servers and their apps under one self-hosted Dokploy panel, the
 role: "Infrastructure lead (for a client)"
 period: "Sep – Oct 2026"
 named: false
-order: 5
+order: 7
 stack: ["Dokploy", "Docker Swarm", "Traefik", "nginx", "Caddy", "Bash", "bats"]
 facts:
   - value: "13"
